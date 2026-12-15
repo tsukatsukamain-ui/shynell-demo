@@ -424,3 +424,11 @@ footer .fine{ margin-top:28px; font-size:11px; opacity:.6; }
   .c-voice blockquote{ font-size:18px; line-height:1.95; }
   .band .row{ font-size:15px; gap:16px; } .band .row .k{ width:64px; font-size:13px; }
 }
+
+/* all pages: body text bold */
+main p, section p, .page-head p, .c-own-t p, .blist p, li, dd, dt, td, details p, .note, .fine{ font-weight:700; color:#2b251f; }
+.c-own-t p{ font-size:16.5px; line-height:2.1; }
+.blist p{ font-size:14.5px; }
+.tag{ font-weight:700; }
+.role, .c-en{ font-weight:700; }
+@media(max-width:700px){ .c-own-t p{ font-size:15.5px; } }
